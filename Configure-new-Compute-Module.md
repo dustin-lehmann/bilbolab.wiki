@@ -20,7 +20,8 @@ make sudo
 Download and install the Raspberry Pi Imager from here: [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
 
 ## 1.3 Flash Raspberry Pi Image
-> [!NOTE] To be added ...
+> [!NOTE] 
+> To be added ...
 
 
 # 2 Configure Compute Module
