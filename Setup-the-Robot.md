@@ -1,5 +1,6 @@
 
-> [!CAUTION] Make sure that
+> [!CAUTION] 
+> Make sure that
 > 1. The Raspberry Pi Compute Module has been flashed and configured (see [[Configure New Compute Module]] )
 > 2. The robot's firmware and software have been installed and transferred (see [[Install Robot Firmware and Software]])
 > 3. The user can connect to the robot (see [[Connect to the Robot]])
@@ -28,4 +29,5 @@ This script will try to retrieve the necessary information from `~/robot/setting
 
 
 # 2 Test the Robot
-> [!Note] To be added ...
+> [!NOTE]
+> To be added ...
