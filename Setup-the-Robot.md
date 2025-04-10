@@ -2,7 +2,7 @@
 > [!CAUTION] 
 > Make sure that
 > 1. The Raspberry Pi Compute Module has been flashed and configured (see [[Configure New Compute Module]] )
-> 2. The robot's firmware and software have been installed and transferred (see [[Install Robot Firmware and Software]])
+> 2. The robot's firmware and software have been installed and transferred (see [[Install Firmware and Software]])
 > 3. The user can connect to the robot (see [[Connect to the Robot]])
 
 # 1 Run Setup
