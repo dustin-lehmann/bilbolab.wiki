@@ -1,6 +1,5 @@
 
 # 1 Flash Raspberry Image onto CM4
-
 ## 1.1 Install RPiBoot
 
 Install RPiBoot on Windows/Linux/MacOS. See https://github.com/raspberrypi/usbboot
@@ -17,15 +16,19 @@ make sudo
 ```
 
 ## 1.2 Install Raspberry Pi Imager
+
 Download and install the Raspberry Pi Imager from here: [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
 
 ## 1.3 Flash Raspberry Pi Image
-> [!NOTE] 
-> To be added ...
+---
+> [!NOTE]
+>  To be added ...
 
 
 # 2 Configure Compute Module
+---
 ## 2.1 Basic Configuration
+---
 ### 2.1.1 Log into Compute Module
 Make sure you can connect to the Compute Module. See [[Connect to the Robot]]. Log into the Compute Module using
 
@@ -96,6 +99,7 @@ dtparam=ant2
 ```
 
 ## 2.2 Setup Networking
+---
 ### 2.2.1 Add USB-Networking to cmdline.txt
 Open `cmdline.txt` with
 ```bash
@@ -216,6 +220,7 @@ Before the `exit 0` line add
 /sbin/iwconfig wlan0 power off
 ```
 ## 2.3 Install Micropython and Hardware
+
 Run
 ```bash
 sudo apt-get install python3-distutils -y 
@@ -232,12 +237,14 @@ sudo -E env PATH=$PATH python3 raspi-blinka.py
 and follow the installer. The Compute Module will reboot after that.
 
 ## 2.4 Python Libraries
+
 Run the following to install all necessary python libraries
 ```bash
 pip3 install orjson evdev h5py cobs pygame dacite adafruit-circuitpython-ssd1306 luma.oled gtts pydub pyttsx3 edge_tts qmt
 ```
 
 ## 2.5 Create Necessary Folders
+
 ```bash
 cd ~
 mkdir robot
@@ -251,6 +258,7 @@ mkdir robot/utils
 mkdir robot/calibration
 ```
 ## 2.6 Install Additional Packages
+
 Run
 ```bash
 sudo apt-get install git -y
@@ -265,6 +273,7 @@ sudo apt install ffmpeg -y
 ```
 
 ## 2.7 Configure Sound System
+
 Open `asound.conf` with
 ```bash
 sudo nano /etc/asound.conf
@@ -308,12 +317,23 @@ crontab -e
 ```
 and add at the end of the file
 ```bash
-@reboot sleep 10 && nohup play -n synth 0 sine 0 repeat > /dev/null 2>&1 &
+@reboot sleep 30 && nohup play -n synth 0 sine 0 repeat > /dev/null 2>&1 &
 ```
 
+## 2.8 Enable Startup Script
 
-## 2.8 Optional Steps
-### 2.8.1 Fish Shell
+Open `crontab` with
+```bash
+crontab -e
+```
+and add to the end of the file
+```bash
+@reboot sleep 5 && /usr/bin/python3 /home/admin/robot/software/robot/applications/startup.py &
+```
+## 2.9 Optional Steps
+
+### 2.9.1 Fish Shell
+
 Install fish shell with
 ```bash
 sudo apt install fish -y
@@ -337,7 +357,8 @@ source ~/.config/fish/config.fish
 sudo rm -r /etc/motd
 ```
 
-### 2.8.2 Enable Camera
+### 2.9.2 Enable Camera
+
 Install an older numpy version to use OpenCV
 ```bash
 pip3 install --upgrade numpy==1.22.4
