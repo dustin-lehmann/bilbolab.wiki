@@ -1,5 +1,5 @@
 # 1 Joysticks
-Joysticks can be used to control the robot, apply and change settings run experiments. Joysticks can be used either in `host managed mode` connected to the host PC or in `standalone mode` connected to the robot itself (see [[Use the Testbed]])
+Joysticks can be used to control the robot, apply and change settings run experiments. Joysticks can be used either in `host' managed mode connected to the host PC or in `standalone` mode connected to the robot itself (see [[Use the BILBO Robots]])
 
 In general all different kinds of joysticks can be used. When connected to the host, almost all Bluetooth or USB joysticks work, whereas when connected to the robot, only Bluetooth joysticks can be used.
 
