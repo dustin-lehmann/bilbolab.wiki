@@ -23,11 +23,11 @@ The `demo` mode can be entered without the use of any host PC. The robot can be 
 1. Turn on the robot
 2. Wait for the side display to display the hostname and the Wi-Fi information
 3. Turn on the Joystick in the compatible mode (see [[Interfaces#1.1.3 Connect using robot side buttons (only on supported hardware)|here]]).
->[!INFO]
+>[!NOTE]
 >For 8BitDo joysticks: Press `Start` + `X`. The joystick will turn on and blink. It vibrates when it connects to a device
 4. The `side button 1` (see [[Hardware]]) will light up if a joystick is connected. If the robot features sound, it will say *"Joystick connected"*.
 5. If no joystick is connected, pair the joystick either using `bluetoothctl` or by double clicking `side button 1`. When clicking the `side button 1`, the screen should display *"Search Joystick..."*. Enable pairing mode on the joystick
->[!INFO]
+>[!NOTE]
 >On 8BitDo controllers, the pairing button is usually located on the back, next to the USB-C port.
 6. Then the joystick is connected, it will state this on the display. If sound is enabled, the robot will say *"Joystick connected"*
 #### Start the Demo Mode
@@ -60,7 +60,7 @@ testbed/software/RobotManager/requirements.txt
 
 ## 3.2 Software Structure
 
-> [!INFO]
+> [!NOTE]
 > To be added ...
 ## 3.3 Standard Application
 
@@ -106,7 +106,7 @@ To connect robots to the host application, you can either do
 To assign a joystick to a robot, follow these steps
 
 1. Make sure a joystick is connected the robot that should be controlled is connected to the host
-> [!INFO]
+> [!NOTE]
 > You can check the connected robots by typing `. robots list` in the CLI GUI
 
 2. You can assign a joystick to the robot using the `assign` command in the `joystick` set.
@@ -123,6 +123,6 @@ Note that <joystick_id> is a number (typically in the range 0-9) and <robot_id> 
 6. You can un-assign a joystick using the `unassign` command in the `joysticks` set
 
 #### Run Experiments or develop custom Software
-> [!INFO]
+> [!NOTE]
 > To be added ...
 
